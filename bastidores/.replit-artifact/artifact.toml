@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/"
+title = "Painel da Arquitetura Humana"
+version = "1.0.0"
+id = "artifacts/bastidores"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22537
+
+[services.development]
+run = "pnpm --filter @workspace/bastidores run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/bastidores", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/bastidores/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22537"
+BASE_PATH = "/"
