@@ -326,7 +326,7 @@ export default function ResultsPage({ results, onReset }: ResultsProps) {
 
             {/* 5º — YouTube */}
             <a
-              href="https://youtube.com/@arquitetodosbastidores"
+              href="https://youtube.com/@arquitetosdosbastidores"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center justify-center gap-3 py-3 rounded-lg text-sm transition-all duration-300 hover:opacity-80"
